@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827; /* gray-900 */
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans), "Nunito", "Inter", sans-serif;
+  --font-mono: var(--font-geist-mono);
+  
+  /* Nudi English / Gamified Color Palette */
+  --color-primary: #58cc02; /* Duolingo Green */
+  --color-primary-dark: #46a302;
+  --color-secondary: #1cb0f6; /* Duolingo Blue */
+  --color-secondary-dark: #1899d6;
+  --color-danger: #ff4b4b; /* Duolingo Red / Hearts */
+  --color-danger-dark: #ea2b2b;
+  --color-warning: #ffc800; /* Duolingo Yellow / XP / Streak */
+  --color-warning-dark: #dca300;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f3f4f6; /* gray-100 */
+  --color-border: #e5e7eb; /* gray-200 */
+  --color-muted: #9ca3af; /* gray-400 */
+}
+
+/* Base resets & styles */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for Gamified Look */
+@utility shadow-button {
+  box-shadow: 0 4px 0 0 var(--color-border);
+}
+@utility shadow-button-primary {
+  box-shadow: 0 4px 0 0 var(--color-primary-dark);
+}
+@utility shadow-button-secondary {
+  box-shadow: 0 4px 0 0 var(--color-secondary-dark);
+}
+@utility shadow-button-danger {
+  box-shadow: 0 4px 0 0 var(--color-danger-dark);
+}
+@utility shadow-button-warning {
+  box-shadow: 0 4px 0 0 var(--color-warning-dark);
+}
+
+@utility active-button {
+  transform: translateY(4px);
+  box-shadow: none !important;
+}
